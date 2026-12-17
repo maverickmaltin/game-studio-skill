@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "game-studio-skill",
+  "description": "The Game Studio skill: six free Claude skills that build any game you can dream up, so you can actually play it",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "game-studio",
+      "description": "Six Claude skills for making your own games: a whole game from one sentence, built to play in your browser, your drawing as the hero, new levels and bosses, a link for your friends, and a playtester that plays it and fixes the bugs.",
+      "source": "./",
+      "category": "entertainment",
+      "homepage": "https://github.com/maverickmaltin/game-studio-skill"
+    }
+  ]
+}

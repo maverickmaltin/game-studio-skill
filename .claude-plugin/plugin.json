@@ -1,0 +1,10 @@
+{
+  "name": "game-studio",
+  "description": "Six free Claude skills that turn Claude into your own game studio: it designs a whole game from one sentence, builds it so you can play it in your browser, turns any drawing into your main character, adds levels and bosses whenever you ask, gives you a link for your friends, and has a playtester that plays the game itself, finds the bugs and fixes them before you've touched it.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/game-studio-skill",
+  "repository": "https://github.com/maverickmaltin/game-studio-skill",
+  "license": "MIT",
+  "keywords": ["game", "game studio", "make a game", "browser game", "HTML5", "platformer", "game design", "playtest", "level design", "drawing to sprite", "itch.io"]
+}
